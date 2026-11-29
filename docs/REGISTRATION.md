@@ -126,6 +126,10 @@ en Supabase, que es la fuente de verdad. El error queda en el log con el id de l
 - **La cuenta de facturación de Google Cloud es de prueba y termina el 29 de diciembre de 2026.** Al terminar,
   Google detiene los recursos (el bucket incluido) salvo que se pase a una cuenta pagada. Antes de esa fecha
   hay que actualizarla o descargar los comprobantes.
+- Para descargarlos todos: `npm run receipts:download -- <carpeta>` (por defecto
+  `~/Downloads/comprobantes-corre-y-liberate`, nunca dentro del repositorio). Usa `.env.local`, solo lee, y
+  deja cada foto como `<estado>/<cedula>_<Nombre_Apellido>.<ext>`. Lo que está en el bucket sin inscripción
+  va a `sin-inscripcion/`. Escribe un `indice.csv` y, si se corta, al volver a correrlo sigue donde iba.
 
 ## Correos al corredor
 
